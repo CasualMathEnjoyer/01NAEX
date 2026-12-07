@@ -1,0 +1,26 @@
+{
+  "included_human_files": [
+    {
+      "source_filename": "naex-reakce_op1_202611301611-lpbd.csv",
+      "sha256": "36a39e1696bd8d984e2d4f07813a82ae24563edaafdf893d8c779fcb57eba231",
+      "rows": 40
+    },
+    {
+      "source_filename": "naex-reakce_OP2_202611301615-hnv0.csv",
+      "sha256": "0ae2f14fe1a1899b32a314944d82c78804fad01c76d73bc79d1846a9c751fdac",
+      "rows": 40
+    },
+    {
+      "source_filename": "naex-reakce_OP3_202611301614-wbqd.csv",
+      "sha256": "6404531119b0a90baeee5be92d54482a57f9a428aa5da02d7a9288af7d645dc9",
+      "rows": 40
+    },
+    {
+      "source_filename": "naex-reakce_4_202611301612-b2i8.csv",
+      "sha256": "d2674a7d5d2c137ab2e564674ce251c234bb3c02c2f9df083fbd9f3d60b2380f",
+      "rows": 40
+    }
+  ],
+  "duplicate_excluded": "naex-reakce_4_202611301612-b2i8 (1).csv",
+  "note": "App fields preserved verbatim; stage=pilot added. No automated data."
+}
