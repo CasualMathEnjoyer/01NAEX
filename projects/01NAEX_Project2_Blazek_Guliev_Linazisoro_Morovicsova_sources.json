@@ -2,25 +2,71 @@
   "included_human_files": [
     {
       "source_filename": "naex-reakce_op1_202611301611-lpbd.csv",
+      "stage": "pilot",
       "sha256": "36a39e1696bd8d984e2d4f07813a82ae24563edaafdf893d8c779fcb57eba231",
       "rows": 40
     },
     {
       "source_filename": "naex-reakce_OP2_202611301615-hnv0.csv",
+      "stage": "pilot",
       "sha256": "0ae2f14fe1a1899b32a314944d82c78804fad01c76d73bc79d1846a9c751fdac",
       "rows": 40
     },
     {
       "source_filename": "naex-reakce_OP3_202611301614-wbqd.csv",
+      "stage": "pilot",
       "sha256": "6404531119b0a90baeee5be92d54482a57f9a428aa5da02d7a9288af7d645dc9",
       "rows": 40
     },
     {
       "source_filename": "naex-reakce_4_202611301612-b2i8.csv",
+      "stage": "pilot",
       "sha256": "d2674a7d5d2c137ab2e564674ce251c234bb3c02c2f9df083fbd9f3d60b2380f",
       "rows": 40
+    },
+    {
+      "source_filename": "naex-reakce_op1_202612061305-1p61.csv",
+      "stage": "design",
+      "sha256": "b6405df3ebc36d95a958c0892502385c35b94e66d7ef8cac07a277642d96206c",
+      "rows": 263
+    },
+    {
+      "source_filename": "naex-reakce_OP2_202612091339-m00o.csv",
+      "stage": "design",
+      "sha256": "3beb57df69730b4686b0424e5fbf4e836495725d26d97ee759459e1b94a67e16",
+      "rows": 263
+    },
+    {
+      "source_filename": "naex-reakce_OP3_202612071220-gtpb 2.csv",
+      "stage": "design",
+      "sha256": "1f723359c8551ffa10f8f5fc8594ed93742e31e0b056151911991f5efa09816b",
+      "rows": 262
+    },
+    {
+      "source_filename": "naex-reakce_operator_4_202612071558-6o3k (1).csv",
+      "stage": "design",
+      "sha256": "bd60b8c4e1c9ccd36a215234f1e5965ee841cf03e74f2ae2b4422836da6a6897",
+      "rows": 262
+    },
+    {
+      "source_filename": "naex-reakce_OP2_202612091413-jb66.csv",
+      "stage": "augment",
+      "sha256": "c2a3381c963c9958b73a1e657dc4bcb25f670255e988130bde71856b7ff8cb03",
+      "rows": 36
+    },
+    {
+      "source_filename": "naex-reakce_OP3_202612071813-hev3.csv",
+      "stage": "augment",
+      "sha256": "0bf3b166ccb3b411209741d77b36b3fe5325c7f139538bd5f44f48b0c494ab9f",
+      "rows": 36
+    },
+    {
+      "source_filename": "naex-reakce_OP4_202612071642-k34t.csv",
+      "stage": "augment",
+      "sha256": "8d65ecb37f761ad9fce14febb77c980e12c6f154c61ce6f76c2cb86da36d342d",
+      "rows": 36
     }
   ],
   "duplicate_excluded": "naex-reakce_4_202611301612-b2i8 (1).csv",
-  "note": "App fields preserved verbatim; stage=pilot added. No automated data."
+  "note": "App fields preserved verbatim; the column stage added (pilot, design, augment). No automated data. The letter columns A, B, C, ... do not mean the same factors in all files (they depend on the page settings), and D-L exist only in the OP3 design file; use the named columns. The OP2 follow-up file is listed under the app default name of its session. The follow-up (augment) session of OP1 is missing."
 }
