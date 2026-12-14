@@ -65,8 +65,20 @@
       "stage": "augment",
       "sha256": "8d65ecb37f761ad9fce14febb77c980e12c6f154c61ce6f76c2cb86da36d342d",
       "rows": 36
+    },
+    {
+      "source_filename": "naex-reakce_OP2_202612121500-oq15.csv",
+      "stage": "control",
+      "sha256": "dace0b58ee51ca66d9f13dbd9ecf11aeb3765c3835c98b61726549325579e61e",
+      "rows": 40
+    },
+    {
+      "source_filename": "naex-reakce_OP3_202612121010-tdne.csv",
+      "stage": "control",
+      "sha256": "c41994be5cf19d7847da2c0c42e59073c4a5218a33d88eef731efbe12efc205f",
+      "rows": 40
     }
   ],
   "duplicate_excluded": "naex-reakce_4_202611301612-b2i8 (1).csv",
-  "note": "App fields preserved verbatim; the column stage added (pilot, design, augment). No automated data. The letter columns A, B, C, ... do not mean the same factors in all files (they depend on the page settings), and D-L exist only in the OP3 design file; use the named columns. The OP2 follow-up file is listed under the app default name of its session. The follow-up (augment) session of OP1 is missing."
+  "note": "App fields preserved verbatim; the column stage added (pilot, design, augment, control). No automated data. The letter columns A, B, C, ... do not mean the same factors in all files (they depend on the page settings), and D-L exist only in the OP3 design file; use the named columns. The OP2 follow-up file is listed under the app default name of its session. The follow-up (augment) session of OP1 is missing."
 }
